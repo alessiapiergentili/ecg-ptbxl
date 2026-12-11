@@ -1,0 +1,6 @@
+*.pt
+*.npy
+*.zip
+ptbxl/
+kaggle_3m/
+.ipynb_checkpoints/

@@ -1,0 +1,14 @@
+{
+  "run": "Kaggle notebook6bd2e76605 (GPU T4), 2026-12-10, 30 epochs, test = fold 10",
+  "test_macro_auc": 0.9167,
+  "test_macro_auc_95ci": [0.9091, 0.9235],
+  "test_macro_f1": 0.7328,
+  "best_val_macro_auc": 0.9229,
+  "per_class": {
+    "NORM": {"n_test_pos": 963, "AUC": 0.941, "threshold": 0.42, "F1": 0.856},
+    "MI":   {"n_test_pos": 550, "AUC": 0.906, "threshold": 0.50, "F1": 0.714},
+    "STTC": {"n_test_pos": 521, "AUC": 0.933, "threshold": 0.22, "F1": 0.749},
+    "CD":   {"n_test_pos": 496, "AUC": 0.910, "threshold": 0.21, "F1": 0.750},
+    "HYP":  {"n_test_pos": 262, "AUC": 0.893, "threshold": 0.52, "F1": 0.595}
+  }
+}
